@@ -1,1 +1,1 @@
-Welcome to the mockingbird wiki!
+Welcome to the mockingbird Wiki!
